@@ -1,6 +1,8 @@
+package Training;
+
 public class Crossfit extends Training{
 
-    private double projectileWight;
+    private final double  projectileWight;
 
     public Crossfit(int averagePulse, int time, double weight, double projectileWight) {
         super( averagePulse,  time, weight);

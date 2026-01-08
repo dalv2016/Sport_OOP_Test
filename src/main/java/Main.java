@@ -1,3 +1,8 @@
+import Training.Boxing;
+import Training.Crossfit;
+import Training.Running;
+import Training.Training;
+
 public  class Main {
     public static void main(String[] args) {
         Training[] activities = {
@@ -7,7 +12,7 @@ public  class Main {
         };
         for (Training activity : activities) {
             activity.outputConsole();
-            System.out.printf("\n");
+            System.out.print("\n");
         }
     }
 }

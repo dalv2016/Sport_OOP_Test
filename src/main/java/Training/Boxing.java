@@ -1,3 +1,5 @@
+package Training;
+
 public class Boxing extends Training{
 
     public Boxing(int averagePulse, int time, double weight) {
